@@ -18,79 +18,92 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon-v4.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=24">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400,0..100,0..1&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=31">
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="nav__logo" href="index.html"><img src="images/logo-cherry.png" alt="girl code home" width="150" height="45"></a>
+    <a class="nav__logo" href="index.html"><img src="girl-code-logo-pink.png" alt="girl code home" width="150" height="45"></a>
     <ul class="nav__links">
       <li><a href="about.html">about</a></li>
       <li><a href="events.html">events</a></li>
-      <li><a href="retreat.html">retreat</a></li>
-      <li><a class="btn btn--small" href="events.html" style="color:var(--blush)">see what's on</a></li>
+      <li><a href="retreat.html" aria-current="page">retreat</a></li>
+      <li class="li-cta"><a class="btn btn--pink btn--small" href="events.html">see what's on</a></li>
+      <li class="li-burger"><button class="burger" type="button" aria-label="open menu" aria-controls="site-menu" aria-expanded="false"><i></i><i></i></button></li>
     </ul>
   </div>
 </header>
 <main>
-
-<section class="hero page-head rt-hero">
-  <div class="wrap" style="display:block">
-    <span class="tag tag--red">retreat · 27–31 may 2027</span>
-    <h1 style="margin-top:20px">girl code: the <em>barcelona retreat.</em></h1>
-    <p class="lede" style="margin-top:20px">a 4-night retreat in the spanish countryside. somewhere between a women's wellbeing retreat and a joyful girls' holiday.</p>
-    <div class="btn-row" style="margin-top:28px">
-      <a class="btn" href="#brochure">get the brochure</a>
-      <span class="sticker rt-spaces">only 12 spaces 🍒</span>
+<div class="only-desk">
+<section class="hero hero--top" style="background-image:url(images/retreat/pool.jpg);background-position:center 80%">
+  <div class="wrap">
+    <div>
+      <h1 class="block-h" style="color:var(--cream)">the barcelona retreat.</h1>
+      <p class="hero__date">27 – 31 may 2027</p>
+      <div class="btn-row" style="margin-top:30px"><a class="btn btn--pink" href="#brochure">get the brochure</a></div>
     </div>
   </div>
 </section>
-
-<section class="follow">
+<div class="tick tick--pink" aria-hidden="true"><span>sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ </span></div>
+<section class="sec sec--light">
   <div class="wrap">
-    <div class="rt-facts">
-      <div><span class="card__meta">when</span><p>thu 27 – mon 31 may 2027<br>(uk may bank holiday weekend)</p></div>
-      <div><span class="card__meta">where</span><p>a private eco-farm just outside of barcelona</p></div>
-      <div><span class="card__meta">who</span><p>a small group of weirdos. come alone or bring a friend</p></div>
-      <div><span class="card__meta">stay</span><p>4 nights, 11 meals, and a whole load of sun</p></div>
+    <p class="serif-h c-cherry lead" style="font-size:56px;max-width:980px;margin:0">a 4-night retreat in the spanish countryside. somewhere between a women's wellbeing retreat and a joyful girls' holiday.</p>
+  </div>
+</section>
+<section class="sec sec--plum" style="padding:72px 0">
+  <div class="wrap">
+    <div class="facts facts--plum">
+      <div><span class="lab">when</span><p>thu 27 – mon 31 may 2027<br>(uk may bank holiday weekend)</p></div>
+      <div><span class="lab">where</span><p>a private eco-farm just outside of barcelona</p></div>
+      <div><span class="lab">who</span><p>a small group of weirdos. come alone or bring a friend</p></div>
+      <div><span class="lab">stay</span><p>4 nights, 11 meals, and a whole load of sun</p></div>
     </div>
-    <figure class="rt-wide"><img src="images/retreat/pool.jpg" alt="the saltwater pool and shaded daybeds at the villa" width="1600" height="1066"></figure>
   </div>
 </section>
-
-<section class="band">
-  <div class="wrap">
-    <h2>healing entered <em>the chat.</em></h2>
-    <p>you're wild at heart and now you're about a softer way of life, but suddenly you feel like you don't get to have fun anymore. things have become all serious, or dare I say, boring <strong>- this is where that changes.</strong></p>
-  </div>
-</section>
-
-<section>
+<section class="sec sec--peach">
   <div class="wrap split">
-    <div><h2>no bar crawl.<br><em>no small talk.</em></h2></div>
-    <div class="prose">
+    <div>
+      <h2 class="serif-h c-cherry" style="font-size:96px">healing entered the chat.</h2>
+      <p style="font-size:21px;margin:28px 0 0">you're wild at heart and now you're about a softer way of life, but suddenly you feel like you don't get to have fun anymore. things have become all serious, or dare I say, boring <strong>- this is where that changes.</strong></p>
+    </div>
+    <div class="photo photo--tall"><img src="images/retreat/fireplace.jpg" alt="a woman by the fireplace surrounded by candles" loading="lazy" style="object-position:center bottom;aspect-ratio:1/1;height:auto;min-height:0"></div>
+  </div>
+</section>
+<section class="sec sec--plum">
+  <div class="wrap split split--top">
+    <h2 class="h-block c-pink">no bar crawl.<br>no small talk.</h2>
+    <div class="prose" style="font-size:19px">
       <p>you've done the benders and boozy holidays, but surface-level energy and 2-day hangovers really aren't your thing anymore. maybe you've recently hung up your disco boots and are stepping into your healing era</p>
       <p>finding your people can be hard enough, especially after a big lifestyle change. you want to experience a retreat because doing the inner work can feel lonely, and you're craving connection with women who are conscious and spiritual, but still oh-so very human.</p>
-      <p><strong>enter, girl code.</strong> the retreats for the 'forever young, wild & free' women - to live, dance and belly laugh together.</p>
+      <p><strong>enter, girl code.</strong> the retreats for the 'forever young, wild &amp; free' women - to live, dance and belly laugh together.</p>
     </div>
   </div>
 </section>
-<section class="follow">
+<section>
+  <div class="pair">
+    <img src="images/retreat/courtyard.jpg" alt="the candlelit courtyard at dusk" loading="lazy">
+    <img src="images/retreat/domes.jpg" alt="woven dome daybeds in the garden" loading="lazy">
+  </div>
+</section>
+<section class="sec sec--soft">
   <div class="wrap">
-    <h2>what we'll <em>get up to.</em></h2>
-    <p class="rt-elements">each day is loosely guided by an element: earth, water, fire, air and ether, woven through our ceremonies, yoga flows and the little moments in between.</p>
-    <div class="grid3 rt-grid">
-      <div class="card"><h3>cacao, yoga + somatic dance</h3><p>cacao circles, element-inspired yoga flows and dancing like nobody's watching (they are, and they're joining in).</p></div>
-      <div class="card"><h3>poolside lounging</h3><p>sun on your skin, a book you won't finish and laughter that makes your belly hurt.</p></div>
-      <div class="card"><h3>chef meals + chaotic kitchen energy</h3><p>half-board catering from our private chef, plus a little diy kitchen action as we cook together as a collective.</p></div>
-      <div class="card"><h3>the natural high</h3><p>let your hair down the holistic way, and find belonging amongst women who just get it.</p></div>
+    <h2 class="serif-h c-cherry" style="font-size:96px">what we'll get up to.</h2>
+    <p style="max-width:720px;margin:24px 0 0;font-size:19px">each day is loosely guided by an element: earth, water, fire, air and ether, woven through our ceremonies, yoga flows and the little moments in between.</p>
+    <div class="cards4">
+      <div class="card card--white"><h3>cacao, yoga + somatic dance</h3><p>cacao circles, element-inspired yoga flows and dancing like nobody's watching (they are, and they're joining in).</p></div>
+      <div class="card card--white"><h3>poolside lounging</h3><p>sun on your skin, a book you won't finish and laughter that makes your belly hurt.</p></div>
+      <div class="card card--white"><h3>chef meals + chaotic kitchen energy</h3><p>half-board catering from our private chef, plus a little diy kitchen action as we cook together as a collective.</p></div>
+      <div class="card card--white"><h3>the natural high</h3><p>let your hair down the holistic way, and find belonging amongst women who just get it.</p></div>
     </div>
-    <div id="brochure" style="margin-top:56px">
+  </div>
+</section>
+<section class="sec sec--light" id="brochure">
+  <div class="wrap">
     <div class="wl__card rt-form">
       <form novalidate>
-        <span class="sticker wl__sticker">only 12 spaces 🍒</span>
-        <h3>get the <em>brochure.</em></h3>
+        <span class="wl__sticker">only 12 spaces</span>
+        <h3 class="serif-h">get the brochure.</h3>
         <p class="muted" style="margin:0 0 22px">all the details, prices, and how to secure your spot, straight to your inbox.</p>
         <label class="field">
           <span>your email</span>
@@ -107,20 +120,19 @@
       </form>
       <div class="wl__done" hidden>
         <img src="images/g-sticker.png" alt="" width="90">
-        <h3>it's in your <em>inbox.</em></h3>
+        <h3 class="serif-h">it's in your inbox.</h3>
         <p>if you can't see it, check your spam. i can't wait to tell you everything x</p>
-        <a class="btn btn--light btn--small" href="https://www.instagram.com/joingirlcode/" target="_blank" rel="noopener">follow @joingirlcode</a>
+        <a class="btn btn--red btn--small" href="https://www.instagram.com/joingirlcode/" target="_blank" rel="noopener">follow @joingirlcode</a>
       </div>
-    </div>
     </div>
   </div>
 </section>
-  <section class="follow">
-  <div class="wrap split rt-villa">
+<section class="sec sec--light" style="padding-top:0">
+  <div class="wrap split">
     <div class="prose">
-      <h2>the <em>villa.</em></h2>
+      <h2 class="serif-h c-cherry" style="font-size:96px">the villa.</h2>
       <p style="margin-top:24px">an 18th-century farmhouse tucked away in the spanish countryside, less than an hour from barcelona airport.</p>
-      <ul class="rt-list">
+      <ul class="ticks">
         <li>7 art-filled bedrooms, each with its own bathroom</li>
         <li>a saltwater pool and cosy daybeds</li>
         <li>a light-filled wellbeing studio for our circles and yoga</li>
@@ -128,47 +140,44 @@
       </ul>
       <p>share a room with a friend, or leave it to me to pair you with someone who'll end up being your new bestie.</p>
     </div>
-    <div class="rt-grid4">
-      <img src="images/retreat/farmhouse.jpg" alt="the farmhouse at golden hour">
-      <img src="images/retreat/bedroom.jpg" alt="one of the bedrooms">
-      <img src="images/retreat/studio.jpg" alt="the wellbeing studio">
-      <img src="images/retreat/firepit.jpg" alt="the fire pit looking over the vineyards">
+    <div class="grid4">
+      <img src="images/retreat/farmhouse.jpg" alt="the farmhouse at golden hour" loading="lazy" style="object-position:62% center">
+      <img src="images/retreat/studio.jpg" alt="the wellbeing studio" loading="lazy">
+      <img src="images/retreat/dinner-wide.jpg" alt="a long dinner table outside" loading="lazy">
+      <img src="images/retreat/bedroom.jpg" alt="one of the bedrooms" loading="lazy">
     </div>
   </div>
 </section>
-
-<section class="band" style="text-align:left">
-  <div class="wrap split">
-    <div><h2>not your <s class="rt-strike">average</s> <em>retreat.</em></h2></div>
-    <div class="prose">
+<section class="sec sec--plum">
+  <div class="wrap split split--top">
+    <h2 class="serif-h c-pink" style="font-size:96px">not your <span class="strike">average</span> retreat.</h2>
+    <div class="prose" style="font-size:21px">
       <p>this isn't a yoga retreat. it isn't a deep-dive healing immersive either. it's a joyful, subtly transformational space where you can show up exactly as you are, go at your own pace, connect, and just be yourself.</p>
       <p>wellbeing isn't a matching set. it's being fully, messily human with women who get it.</p>
     </div>
   </div>
 </section>
-
-<section>
+<section class="sec sec--light">
   <div class="wrap split">
+    <div class="arch"><img src="images/alex-arch.jpg" alt="alex sitting on a cushion, holding space in a cacao circle" width="900" height="1200" loading="lazy"></div>
     <div>
-      <span class="tag tag--rose">your host</span>
-      <h2 style="margin-top:20px">hi, i'm <em>Alex.</em></h2>
-      <div class="arch"><img src="images/alex-arch.jpg" alt="alex sitting on a cushion, holding space in a cacao circle" width="900" height="1200" loading="lazy"></div>
-    </div>
-    <div class="prose">
-      <p><strong>i'm not a master, a teacher or a healer.</strong> i'm here to sit alongside you, guide you, and be part of your journey.</p>
-      <p>i'm a certified space holder and cacao practitioner, working with ceremonial grade cacao, authentic relating, nervous system regulation, journaling and meditation.</p>
+      <span class="label" style="color:var(--aperol)">your host</span>
+      <h2 class="serif-h c-cherry" style="font-size:100px">hi, i'm Alex.</h2>
+      <div class="prose" style="margin-top:28px">
+        <p><strong>i'm not a master, a teacher or a healer.</strong> i'm here to sit alongside you, guide you, and be part of your journey.</p>
+        <p>i'm a certified space holder and cacao practitioner, working with ceremonial grade cacao, authentic relating, nervous system regulation, journaling and meditation.</p>
         <p>most of all, my aim is to help you to feel the freedom to be your full, weird self, and to know what it's like to truly belong in sisterhood.</p>
-      <p><a href="about.html">more about me + girl code →</a></p>
+        <p><a href="about.html">more about me + girl code →</a></p>
+      </div>
     </div>
   </div>
 </section>
-
-<section class="follow" id="brochure-2">
+<section class="sec sec--soft" id="brochure-2">
   <div class="wrap">
-    <div class="wl__card rt-form">
+    <div class="wl__card wl__card--cream rt-form">
       <form novalidate>
-        <span class="sticker wl__sticker">only 12 spaces 🍒</span>
-        <h3>get the <em>brochure.</em></h3>
+        <span class="wl__sticker">only 12 spaces</span>
+        <h3 class="serif-h">get the brochure.</h3>
         <p class="muted" style="margin:0 0 22px">all the details, prices, and how to secure your spot, straight to your inbox.</p>
         <label class="field">
           <span>your email</span>
@@ -185,14 +194,150 @@
       </form>
       <div class="wl__done" hidden>
         <img src="images/g-sticker.png" alt="" width="90">
-        <h3>it's in your <em>inbox.</em></h3>
+        <h3 class="serif-h">it's in your inbox.</h3>
         <p>if you can't see it, check your spam. i can't wait to tell you everything x</p>
-        <a class="btn btn--light btn--small" href="https://www.instagram.com/joingirlcode/" target="_blank" rel="noopener">follow @joingirlcode</a>
+        <a class="btn btn--red btn--small" href="https://www.instagram.com/joingirlcode/" target="_blank" rel="noopener">follow @joingirlcode</a>
       </div>
     </div>
   </div>
 </section>
-
+</div>
+<div class="only-phone">
+<section class="hero hero--top" style="background-image:url(images/retreat/pool.jpg);background-position:center 80%">
+  <div class="wrap">
+    <div>
+      <h1 class="block-h" style="color:var(--cream)">the barcelona retreat.</h1>
+      <p class="hero__date">27 – 31 may 2027</p>
+      <div class="btn-row" style="margin-top:30px"><a class="btn btn--pink" href="#brochure-m">get the brochure</a></div>
+    </div>
+  </div>
+</section>
+<div class="tick tick--pink" aria-hidden="true"><span>sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ sunshine ✦ cacao ✦ belly laughs ✦ long lunches ✦ new best friends ✦ </span></div>
+<section class="sec sec--light">
+  <div class="wrap">
+    <p class="serif-h c-cherry lead" style="font-size:60px;max-width:1000px;margin:0">somewhere between a women's wellbeing retreat and a joyful girls' holiday.</p>
+    <div class="facts facts--blush" style="margin-top:56px">
+      <div><span class="lab">when</span><p>thu 27 – mon 31 may 2027<br>(uk bank holiday weekend)</p></div>
+      <div><span class="lab">where</span><p>a private eco-farm, an hour from barcelona</p></div>
+      <div><span class="lab">who</span><p>12 weirdos. come solo or bring a friend</p></div>
+      <div><span class="lab">stay</span><p>4 nights, 11 meals + a whole load of sun</p></div>
+    </div>
+  </div>
+</section>
+<section class="sec sec--peach">
+  <div class="wrap split split--stretch">
+    <div style="align-self:center">
+      <h2 class="serif-h c-cherry" style="font-size:96px">healing entered the chat.</h2>
+      <div class="prose" style="font-size:20px;margin-top:30px">
+        <p>you're wild at heart, but you're in your softer era now. you've done the benders and the boozy holidays, and 2-day hangovers just aren't your thing anymore.</p>
+        <p>but doing the inner work can feel lonely, and things have got a bit serious (dare i say, boring).</p>
+        <p><strong>no bar crawl. no small talk. just a house full of women who are spiritual, silly and oh-so very human.</strong></p>
+      </div>
+    </div>
+    <div class="photo photo--fill"><img src="images/retreat/fireplace.jpg" alt="a woman by the fireplace surrounded by candles" loading="lazy" style="object-position:center bottom;aspect-ratio:1/1;height:auto;min-height:0"></div>
+  </div>
+</section>
+<section class="pair-wrap">
+  <div class="pair">
+    <img src="images/retreat/courtyard.jpg" alt="the candlelit courtyard at dusk" loading="lazy">
+    <img src="images/retreat/domes.jpg" alt="woven dome daybeds in the garden" loading="lazy">
+  </div>
+</section>
+<section class="sec sec--soft">
+  <div class="wrap">
+    <h2 class="serif-h c-cherry" style="font-size:96px">what we'll get up to.</h2>
+    <p style="max-width:720px;margin:24px 0 0;font-size:19px">each day is loosely guided by an element: earth, water, fire, air and ether.</p>
+    <div class="cards4">
+      <div class="card card--white"><h3>cacao, yoga + somatic dance</h3><p>cacao circles, elemental yoga and dancing like nobody's watching (they are, and they're joining in).</p></div>
+      <div class="card card--white"><h3>poolside lounging</h3><p>sun on your skin, a book you won't finish and laughter that makes your belly hurt.</p></div>
+      <div class="card card--white"><h3>chef meals + chaotic kitchen energy</h3><p>half-board catering from our private chef, plus a little diy kitchen action together.</p></div>
+      <div class="card card--white"><h3>the natural high</h3><p>let your hair down the holistic way, with women who just get it.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sec sec--plum">
+  <div class="wrap statement">
+    <h2 class="h-block c-pink">not your <span class="strike">average</span> retreat.</h2>
+    <p>not a yoga retreat. not a deep-dive healing immersive. a joyful, subtly transformational space where you can show up exactly as you are, go at your own pace and just be yourself.</p>
+  </div>
+</section>
+<section class="sec sec--light">
+  <div class="wrap split split--stretch">
+    <div style="align-self:center">
+      <span class="label" style="color:var(--aperol)">the villa</span>
+      <h2 class="serif-h c-cherry" style="font-size:88px">an 18th-century farmhouse.</h2>
+      <p style="margin:22px 0 14px">7 bedrooms with private bathrooms, a saltwater pool, and a fire pit for late-night chats.</p>
+      <p style="margin:0">share with a friend, or leave it to me to pair you with your new bestie.</p>
+    </div>
+    <div class="grid4 grid4--fill">
+      <img src="images/retreat/farmhouse.jpg" alt="the farmhouse at golden hour" loading="lazy" style="object-position:62% center">
+      <img src="images/retreat/studio.jpg" alt="the wellbeing studio" loading="lazy">
+      <img src="images/retreat/dinner-wide.jpg" alt="a long dinner table outside" loading="lazy">
+      <img src="images/retreat/bedroom.jpg" alt="one of the bedrooms" loading="lazy">
+    </div>
+  </div>
+</section>
+<section class="sec sec--light" style="padding-top:0">
+  <div class="wrap split">
+    <div class="arch"><img src="images/alex-arch.jpg" alt="alex sitting on a cushion, holding space in a cacao circle" width="900" height="1200" loading="lazy"></div>
+    <div>
+      <span class="label" style="color:var(--aperol)">your host</span>
+      <h2 class="serif-h c-cherry" style="font-size:100px">hi, i'm Alex.</h2>
+      <div class="prose" style="margin-top:28px">
+        <p><strong>i'm not a master, a teacher or a healer.</strong> i'm here to sit alongside you, guide you, and be part of your journey.</p>
+        <p>i'm a certified space holder and cacao practitioner, and my aim is to help you feel the freedom to be your full, weird self, and to know what it's like to truly belong in sisterhood.</p>
+        <p><a href="about.html">more about me + girl code →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec sec--soft" id="brochure-m">
+  <div class="wrap">
+    <div class="wl__card wl__card--cream rt-form">
+      <form novalidate>
+        <span class="wl__sticker">only 12 spaces</span>
+        <h3 class="serif-h">get the brochure.</h3>
+        <p class="muted" style="margin:0 0 22px">all the details, prices, and how to secure your spot, straight to your inbox.</p>
+        <label class="field">
+          <span>your email</span>
+          <input type="email" name="fields[email]" placeholder="you@email.com" autocomplete="email" required>
+        </label>
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <span>yes, send me the brochure and girl code updates about the retreat. i can unsubscribe anytime.</span>
+        </label>
+        <input type="hidden" name="ml-submit" value="1">
+        <input type="hidden" name="anticsrf" value="true">
+        <button class="btn wl__btn" type="submit">send it over!</button>
+        <p class="wl__err" role="alert"></p>
+      </form>
+      <div class="wl__done" hidden>
+        <img src="images/g-sticker.png" alt="" width="90">
+        <h3 class="serif-h">it's in your inbox.</h3>
+        <p>if you can't see it, check your spam. i can't wait to tell you everything x</p>
+        <a class="btn btn--red btn--small" href="https://www.instagram.com/joingirlcode/" target="_blank" rel="noopener">follow @joingirlcode</a>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="girl-code-logo-pink.png" alt="girl code" width="140" height="42">
+      <p>find your girls.</p>
+    </div>
+    <div class="foot-links">
+      <a href="https://www.instagram.com/joingirlcode/" target="_blank" rel="noopener">@joingirlcode</a>
+      <a href="mailto:hello@joingirlcode.com">hello@joingirlcode.com</a>
+      <a href="events.html">events</a>
+      <a href="retreat.html">retreat</a>
+      <a href="https://www.facebook.com/groups/1858756918906532/" target="_blank" rel="noopener">community</a>
+      <a href="terms.html">terms</a>
+    </div>
+  </div>
+</footer>
 <script>
 (function(){
   var ACC='2694090', FORM='202403222548121300';
@@ -220,21 +365,12 @@
   });
 })();
 </script>
-</main>
-<footer>
-  <div class="wrap">
-    <div>
-      <img src="images/logo-peach-v2.png" alt="girl code" width="140" height="42">
-      <p>find your girls. 🍒</p>
-    </div>
-    <div class="foot-links">
-      <a href="https://www.instagram.com/joingirlcode/" target="_blank" rel="noopener">@joingirlcode</a>
-      <a href="mailto:hello@joingirlcode.com">hello@joingirlcode.com</a>
-      <a href="retreat.html">retreat</a>
-      <a href="events.html">events</a>
-      <a href="https://www.facebook.com/groups/1858756918906532/" target="_blank" rel="noopener">community</a>
-    </div>
-  </div>
-</footer>
+<a class="float-pill" href="#brochure" aria-label="get the brochure">get the brochure ↓</a>
+<script>
+(function(){var p=document.querySelector('.float-pill');if(!p)return;var m=window.matchMedia('(max-width:640px)');function F(){return document.getElementById(m.matches?'brochure-m':'brochure');}
+function u(){var f=F();if(!f)return;p.setAttribute('href','#'+f.id);var r=f.getBoundingClientRect(),past=window.scrollY>window.innerHeight*0.7,atForm=r.top<window.innerHeight&&r.bottom>0;p.classList.toggle('show',past&&!atForm);}
+window.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();})();
+</script>
+<script src="menu.js"></script>
 </body>
 </html>
