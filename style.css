@@ -451,3 +451,4 @@ body.menu-open{overflow:hidden}
 .strip img{height:420px;min-height:0;display:block}
 @media (max-width:1000px){.strip{grid-template-rows:auto}.strip img{height:auto}}
 .photo--fill{overflow:hidden}
+@media (max-width:640px){.hero--ev{background-size:auto 150%!important;background-position:50% 100%!important}}
